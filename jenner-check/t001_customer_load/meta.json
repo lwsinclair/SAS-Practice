@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_customer_load",
+  "source_file": "customer_load.sas",
+  "source_blob_sha": "d84ca64248dae1474e38aa973c2118379a28ec98",
+  "source_commit": "3c0565054282ae38a9e156747955438c54632793",
+  "tier": "real_data",
+  "notes": "Author's DATA step run verbatim: reads two customer records (id numeric, name char) from inline DATALINES into the CUSTOMER dataset. A PROC PRINT was appended so the loaded dataset is visible in the listing. No external data or path substitution needed; the data is inline."
+}
